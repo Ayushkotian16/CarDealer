@@ -1,0 +1,38 @@
+/* Car Details Section */
+.car-details-container {
+  padding: 20px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.15);
+  margin-bottom: 25px;
+}
+
+.car-details-container .car-image {
+  width: 100%;
+  max-width: 320px;
+  height: 180px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.car-details-container .car-title {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #343a40;
+  margin-bottom: 10px;
+}
+
+.car-details-container .car-specs {
+  font-size: 1rem;
+  color: #6c757d;
+  margin-bottom: 10px;
+}
+
+.car-details-container .car-price {
+  font-weight: 700;
+  font-size: 1.4rem;
+  color: #007bff;
+  margin-top: 10px;
+}

@@ -1,0 +1,2 @@
+ALTER TABLE bookings
+ADD COLUMN booking_code VARCHAR(6) NOT NULL AFTER id;

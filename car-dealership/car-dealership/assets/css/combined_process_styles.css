@@ -1,0 +1,259 @@
+/* Hero Section */
+.hero-section {
+  position: relative;
+  height: 400px;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+.hero-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  filter: brightness(0.6);
+  z-index: -1;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.hero-content .lead {
+  font-size: 1.25rem;
+  margin-bottom: 2rem;
+}
+
+.hero-content .btn-primary {
+  font-size: 1.25rem;
+  padding: 0.75rem 2rem;
+}
+
+/* Filter Section */
+.filter-section {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.filter-section h3 {
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+.filter-section .form-label {
+  font-weight: 500;
+}
+
+.filter-section .form-select {
+  height: 45px;
+}
+
+/* Featured Cars */
+.car-card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.car-card .car-image {
+  width: 100%;
+  height: 180px;
+  background-size: cover;
+  background-position: center;
+}
+
+.car-card .card-body {
+  padding: 1rem;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.car-card .card-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #343a40;
+}
+
+.car-price {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: #007bff;
+  margin-bottom: 0.75rem;
+}
+
+.car-features {
+  margin-top: auto;
+  font-size: 0.9rem;
+  color: #6c757d;
+  display: flex;
+  gap: 1rem;
+}
+
+.car-feature i {
+  margin-right: 0.3rem;
+  color: #007bff;
+}
+
+/* Buttons */
+.btn-primary, .btn-outline-primary {
+  border-radius: 5px;
+  font-weight: 600;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #0056b3;
+  border-color: #0056b3;
+}
+
+.btn-outline-primary:hover {
+  background-color: #007bff;
+  color: #fff;
+}
+
+/* Why Choose Us Section */
+.card.text-center {
+  border-radius: 10px;
+  transition: box-shadow 0.3s ease;
+}
+
+.card.text-center:hover {
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.card .fs-1 {
+  color: #007bff;
+}
+
+.card-title {
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.card-text {
+  color: #6c757d;
+  font-size: 1rem;
+}
+
+/* Testimonials */
+.testimonial {
+  background: #fff;
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.testimonial-content p {
+  font-style: italic;
+  color: #555;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.testimonial-author h5 {
+  font-weight: 600;
+  margin-bottom: 0;
+}
+
+.testimonial-author p {
+  font-size: 0.9rem;
+  color: #888;
+}
+
+/* About Section */
+.about-section {
+  background: #fff;
+}
+
+.about-image {
+  width: 100%;
+  height: 350px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 10px;
+}
+
+.about-section h2 {
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.about-section p.lead {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.about-section p {
+  color: #555;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.about-section .btn-primary,
+.about-section .btn-outline-primary {
+  margin-top: 1rem;
+  border-radius: 5px;
+  font-weight: 600;
+}
+
+/* Contact Section */
+.contact-form {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.contact-form .form-label {
+  font-weight: 600;
+}
+
+.contact-form .form-control {
+  border-radius: 5px;
+  height: 45px;
+}
+
+.contact-form textarea.form-control {
+  height: auto;
+  min-height: 120px;
+}
+
+.contact-form button.btn-primary {
+  border-radius: 5px;
+  font-weight: 600;
+  padding: 0.75rem 2rem;
+}
+
+/* Responsive */
+@media (max-width: 767px) {
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+  .car-card .car-image {
+    height: 150px;
+  }
+  .about-image {
+    height: 250px;
+  }
+}
